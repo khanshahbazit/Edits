@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Khan Shahbaz — Thumbnail Artist</title>
+  <meta name="description" content="Khan Shahbaz — Professional thumbnail artist, cinematic & high-conversion thumbnails." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- AOS for scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Swiper for testimonials/gallery slider -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= Preloader ================= -->
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-wrap">
+      <div class="loader-circle"></div>
+      <p>Loading creative assets...</p>
+    </div>
+  </div>
+
+  <!-- ================= Top navigation (minimal) ================= -->
+  <header class="top-nav">
+    <nav class="nav-inner container">
+      <div class="brand-text">Khan Shahbaz</div>
+      <ul class="nav-links">
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Prices</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button class="drawer-close" id="drawerClose">×</button>
+    <ul>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Prices</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section id="hero" class="hero">
+    <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-inner container">
+      <div class="hero-left" data-aos="fade-right" data-aos-delay="200">
+        <h1 class="hero-title" id="typedTitle">Khan Shahbaz</h1>
+        <p class="hero-sub">Premium thumbnail artist — cinematic, click-worthy, conversion-focused.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#portfolio">See My Thumbnails</a>
+          <a class="btn btn-outline" href="#contact">Contact (Email)</a>
+        </div>
+
+        <div class="hero-small-stats">
+          <div><strong><span class="stat-num" data-target="200">0</span>+</strong><span>Thumbnails</span></div>
+          <div><strong><span class="stat-num" data-target="50">0</span>+</strong><span>Clients</span></div>
+          <div><strong><span class="stat-num" data-target="3">0</span>+</strong><span>Years</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left" data-aos-delay="400">
+        <!-- Floating thumbnails preview (no logos anywhere) -->
+        <div class="floating-showcase">
+          <div class="fs-card" data-src="thumb1.jpg"><img src="thumb1.jpg" alt="thumb1"></div>
+          <div class="fs-card" data-src="thumb2.jpg"><img src="thumb2.jpg" alt="thumb2"></div>
+          <div class="fs-card" data-src="thumb3.jpg"><img src="thumb3.jpg" alt="thumb3"></div>
+          <div class="fs-card" data-src="thumb4.jpg"><img src="thumb4.jpg" alt="thumb4"></div>
+          <div class="fs-card" data-src="thumb5.jpg"><img src="thumb5.jpg" alt="thumb5"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= About ================= -->
+  <section id="about" class="about">
+    <div class="container about-inner">
+      <h2 data-aos="fade-up">About Me</h2>
+      <p class="lead" data-aos="fade-up" data-aos-delay="100">
+        I’m <strong>Khan Shahbaz</strong>, a professional thumbnail artist focused on creating high-impact thumbnails that increase clicks and engagement.
+        I design cinematic scenes, clear titles, and face-focus layouts to maximize CTR. I deliver fast, provide layered source files on request,
+        and work with creators to optimise for audience behaviour.
+      </p>
+
+      <div class="skill-grid" data-aos="fade-up" data-aos-delay="200">
+        <div class="skill">
+          <label>Composition</label>
+          <div class="bar" data-value="95"><span></span></div>
+        </div>
+        <div class="skill">
+          <label>Color & Grading</label>
+          <div class="bar" data-value="90"><span></span></div>
+        </div>
+        <div class="skill">
+          <label>Typography</label>
+          <div class="bar" data-value="85"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Portfolio (single gallery - no categories) ================= -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2 data-aos="fade-up">Portfolio</h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="80">Click any thumbnail to view a large preview.</p>
+
+      <div class="portfolio-grid" id="portfolioGrid" data-aos="fade-up" data-aos-delay="160">
+        <!-- PRIMARY thumbnails (replace these with your real images in the folder) -->
+        <div class="p-card" data-src="thumb1.jpg">
+          <img src="thumb1.jpg" alt="Thumbnail 1">
+          <div class="p-overlay">
+            <h4>Thumbnail 1</h4>
+            <p>High-impact cinematic composition</p>
+          </div>
+        </div>
+
+        <div class="p-card" data-src="thumb2.jpg">
+          <img src="thumb2.jpg" alt="Thumbnail 2">
+          <div class="p-overlay">
+            <h4>Thumbnail 2</h4>
+            <p>Bold language + face focus</p>
+          </div>
+        </div>
+
+        <div class="p-card" data-src="thumb3.jpg">
+          <img src="thumb3.jpg" alt="Thumbnail 3">
+          <div class="p-overlay">
+            <h4>Thumbnail 3</h4>
+            <p>Action & drama composition</p>
+          </div>
+        </div>
+
+        <div class="p-card" data-src="thumb4.jpg">
+          <img src="thumb4.jpg" alt="Thumbnail 4">
+          <div class="p-overlay">
+            <h4>Thumbnail 4</h4>
+            <p>Minimal product + clear title</p>
+          </div>
+        </div>
+
+        <div class="p-card" data-src="thumb5.jpg">
+          <img src="thumb5.jpg" alt="Thumbnail 5">
+          <div class="p-overlay">
+            <h4>Thumbnail 5</h4>
+            <p>Vibrant colour grading</p>
+          </div>
+        </div>
+
+        <!-- Duplicate some to enlarge gallery: you can remove duplicates or replace -->
+        <div class="p-card" data-src="thumb1.jpg"><img src="thumb1.jpg" alt=""><div class="p-overlay"><h4>Thumbnail 6</h4><p>Variant</p></div></div>
+        <div class="p-card" data-src="thumb2.jpg"><img src="thumb2.jpg" alt=""><div class="p-overlay"><h4>Thumbnail 7</h4><p>Variant</p></div></div>
+        <div class="p-card" data-src="thumb3.jpg"><img src="thumb3.jpg" alt=""><div class="p-overlay"><h4>Thumbnail 8</h4><p>Variant</p></div></div>
+        <div class="p-card" data-src="thumb4.jpg"><img src="thumb4.jpg" alt=""><div class="p-overlay"><h4>Thumbnail 9</h4><p>Variant</p></div></div>
+        <div class="p-card" data-src="thumb5.jpg"><img src="thumb5.jpg" alt=""><div class="p-overlay"><h4>Thumbnail 10</h4><p>Variant</p></div></div>
+      </div>
+
+      <div class="portfolio-more" data-aos="fade-up" data-aos-delay="240">
+        <button id="loadMoreBtn" class="btn-ghost">Load More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Services (prices fixed to ₹100–₹300) ================= -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 data-aos="fade-up">Pricing</h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="80">Simple, clear pricing — perfect for creators. (All prices in INR)</p>
+
+      <div class="service-grid" data-aos="fade-up" data-aos-delay="160">
+        <div class="service-card">
+          <h3>Quick</h3>
+          <p>Single thumbnail — basic edit, quick delivery</p>
+          <div class="price">₹100</div>
+          <a href="mailto:khanshahbazit@gmail.com?subject=Order%20: %20Quick%20Thumbnail&body=Hi%20Shahbaz,%0AI%20want%20to%20order%20a%20Quick%20Thumbnail%20(₹100).%20Please%20share%20details." class="btn-ghost">Order via Email</a>
+        </div>
+
+        <div class="service-card popular">
+          <h3>Standard</h3>
+          <p>Edited thumbnail + title composition</p>
+          <div class="price">₹200</div>
+          <a href="mailto:khanshahbazit@gmail.com?subject=Order%20: %20Standard%20Thumbnail&body=Hi%20Shahbaz,%0AI%20want%20to%20order%20a%20Standard%20Thumbnail%20(₹200).%20Please%20share%20details." class="btn">Order via Email</a>
+        </div>
+
+        <div class="service-card">
+          <h3>Premium</h3>
+          <p>Advanced composition, grading, layered source file</p>
+          <div class="price">₹300</div>
+          <a href="mailto:khanshahbazit@gmail.com?subject=Order%20: %20Premium%20Thumbnail&body=Hi%20Shahbaz,%0AI%20want%20to%20order%20a%20Premium%20Thumbnail%20(₹300).%20Please%20share%20details." class="btn-ghost">Order via Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Testimonials (simple swiper) ================= -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2 data-aos="fade-up">Clients</h2>
+      <div class="swiper mySwiper" data-aos="fade-up" data-aos-delay="120">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <blockquote class="testimonial">“Shahbaz’s thumbnails boosted our CTR overnight.” <footer>- Gaming Creator</footer></blockquote>
+          </div>
+          <div class="swiper-slide">
+            <blockquote class="testimonial">“Fast, creative, and professional.” <footer>- Tech YouTuber</footer></blockquote>
+          </div>
+          <div class="swiper-slide">
+            <blockquote class="testimonial">“He knows what works — true pro.” <footer>- Streamer</footer></blockquote>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Contact (mailto based form) ================= -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 data-aos="fade-up">Contact</h2>
+      <p data-aos="fade-up" data-aos-delay="80">For orders and enquiries — email me directly at <strong><a href="mailto:khanshahbazit@gmail.com">khanshahbazit@gmail.com</a></strong> or use the quick email form below (opens your mail client).</p>
+
+      <!-- Using mailto to keep form simple & reliable -->
+      <form id="contactForm" data-aos="fade-up" data-aos-delay="160" onsubmit="return mailtoSubmit(this);">
+        <div class="form-grid">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <input type="text" name="subject" placeholder="Subject (e.g., 'Order: Standard')" required>
+        </div>
+        <textarea name="message" rows="6" placeholder="Message & project details (links, references)" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn">Send Email</button>
+          <button type="button" id="whatsappBtn" class="btn-ghost">Chat on WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= Footer ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Khan Shahbaz — All rights reserved • Email: <a href="mailto:khanshahbazit@gmail.com">khanshahbazit@gmail.com</a></small>
+    </div>
+  </footer>
+
+  <!-- ================= Modal root for previews ================= -->
+  <div id="modalRoot" aria-hidden="true"></div>
+
+  <!-- ================= Scripts (CDN) ================= -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Main script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
